@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.5](https://github.com/OscillateLabsLLC/skill-monster-scanner/compare/v2.2.4...v2.2.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** lock filelock 4.x for Python 3.11+ (3.10 resolves 4.1.0) ([58551e4](https://github.com/OscillateLabsLLC/skill-monster-scanner/commit/58551e426cb8b33b7fc092bef67150e4fa17c441))
+* **deps:** lock filelock 4.x for Python 3.11+ (Python 3.10 stays supported) ([206e9e5](https://github.com/OscillateLabsLLC/skill-monster-scanner/commit/206e9e5c965302be83769212e1e2d710b867ee58))
+
 ## [2.2.4](https://github.com/OscillateLabsLLC/skill-monster-scanner/compare/v2.2.3...v2.2.4) (2026-11-04)
 
 
